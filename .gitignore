@@ -1,0 +1,25 @@
+# Android build output and local config
+app/build/
+app/app/build/
+app/.gradle/
+app/local.properties
+.gradle/
+.idea/
+*.iml
+
+# Signing secrets — never commit
+*.jks
+*.keystore
+keystore.properties
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Built APKs (share them directly, not through git)
+mission/output/*.apk
+missions-archive/
+
+# Claude Code local overrides
+.claude/settings.local.json

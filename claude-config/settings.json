@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python scripts/*)",
+      "Bash(python3 scripts/*)",
+      "Bash(py scripts/*)",
+      "Bash(./gradlew *)",
+      "Bash(gradlew.bat *)",
+      "Bash(cd app && ./gradlew *)",
+      "Bash(adb devices)",
+      "Bash(adb install *)",
+      "Bash(adb shell monkey *)",
+      "Bash(adb logcat *)",
+      "Bash(git status)",
+      "Bash(git log *)",
+      "Bash(git diff *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Read(./mission/**)",
+      "Edit(./mission/**)",
+      "Write(./mission/**)"
+    ],
+    "deny": [
+      "Read(./**/*.jks)",
+      "Read(./**/*.keystore)",
+      "Read(./**/.env)",
+      "Bash(git push *)",
+      "Bash(rm -rf *)"
+    ]
+  }
+}

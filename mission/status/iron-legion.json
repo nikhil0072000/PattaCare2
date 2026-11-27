@@ -1,0 +1,13 @@
+{
+  "agent": "iron-legion",
+  "phase": 0,
+  "state": "waiting",
+  "step": "",
+  "progress": 0,
+  "started": null,
+  "lastUpdate": "2026-11-27T18:02:16+05:30",
+  "retries": {},
+  "errors": [],
+  "blockedBy": null,
+  "lastError": null
+}

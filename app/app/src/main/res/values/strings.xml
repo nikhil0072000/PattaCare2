@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PattaCare</string>
+    <string name="placeholder_title">PattaCare</string>
+    <string name="placeholder_subtitle">Setup complete. Screens arrive in Phase 5.</string>
+</resources>
